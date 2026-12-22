@@ -1,0 +1,30 @@
+{
+  "properties": 12,
+  "months": 36,
+  "rows": 432,
+  "total_noi_cr": 369.87,
+  "budget_noi_cr": 378.88,
+  "noi_variance_pct": -2.38,
+  "backtest_mape_pct": 3.71,
+  "worst_property": "P01",
+  "worst_variance_pct": -5.4,
+  "best_property": "P03",
+  "best_variance_pct": 1.24,
+  "forecast": [
+    {
+      "scenario": "Downside",
+      "forecast_noi_cr": 113.66,
+      "noi_multiplier": 0.913
+    },
+    {
+      "scenario": "Base",
+      "forecast_noi_cr": 130.33,
+      "noi_multiplier": 1.0469
+    },
+    {
+      "scenario": "Upside",
+      "forecast_noi_cr": 140.26,
+      "noi_multiplier": 1.1267
+    }
+  ]
+}
